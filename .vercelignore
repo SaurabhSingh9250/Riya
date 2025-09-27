@@ -1,0 +1,7 @@
+node_modules
+.git
+.DS_Store
+*.log
+vite.config.ts.*
+*.tar.gz
+README.md
